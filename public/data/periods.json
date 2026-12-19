@@ -1,0 +1,1122 @@
+[
+	{
+		"territory": "Algeria",
+		"isoCode": "DZA",
+		"power": "France",
+		"startYear": 1848,
+		"endYear": 1962
+	},
+	{
+		"territory": "Angola",
+		"isoCode": "AGO",
+		"power": "Portugal",
+		"startYear": 1576,
+		"endYear": 1975
+	},
+	{
+		"territory": "Antigua and Barbuda",
+		"isoCode": "ATG",
+		"power": "United Kingdom",
+		"startYear": 1632,
+		"endYear": 1981
+	},
+	{
+		"territory": "Argentina",
+		"isoCode": "ARG",
+		"power": "Spain",
+		"startYear": 1580,
+		"endYear": 1819
+	},
+	{
+		"territory": "Australia",
+		"isoCode": "AUS",
+		"power": "United Kingdom",
+		"startYear": 1829,
+		"endYear": 1919
+	},
+	{
+		"territory": "Bahamas",
+		"isoCode": "BHS",
+		"power": "United Kingdom",
+		"startYear": 1783,
+		"endYear": 1973
+	},
+	{
+		"territory": "Bahrain",
+		"isoCode": "BHR",
+		"power": "United Kingdom",
+		"startYear": 1861,
+		"endYear": 1971
+	},
+	{
+		"territory": "Bangladesh",
+		"isoCode": "BGD",
+		"power": "United Kingdom",
+		"startYear": 1857,
+		"endYear": 1947
+	},
+	{
+		"territory": "Barbados",
+		"isoCode": "BRB",
+		"power": "United Kingdom",
+		"startYear": 1627,
+		"endYear": 1966
+	},
+	{
+		"territory": "Belize",
+		"isoCode": "BLZ",
+		"power": "Spain",
+		"startYear": 1524,
+		"endYear": 1797
+	},
+	{
+		"territory": "Belize",
+		"isoCode": "BLZ",
+		"power": "United Kingdom",
+		"startYear": 1863,
+		"endYear": 1981
+	},
+	{
+		"territory": "Benin",
+		"isoCode": "BEN",
+		"power": "France",
+		"startYear": 1894,
+		"endYear": 1960
+	},
+	{
+		"territory": "Bhutan",
+		"isoCode": "BTN",
+		"power": "United Kingdom",
+		"startYear": 1910,
+		"endYear": 1949
+	},
+	{
+		"territory": "Bolivia",
+		"isoCode": "BOL",
+		"power": "Spain",
+		"startYear": 1559,
+		"endYear": 1825
+	},
+	{
+		"territory": "Botswana",
+		"isoCode": "BWA",
+		"power": "United Kingdom",
+		"startYear": 1895,
+		"endYear": 1966
+	},
+	{
+		"territory": "Brazil",
+		"isoCode": "BRA",
+		"power": "Portugal",
+		"startYear": 1533,
+		"endYear": 1822
+	},
+	{
+		"territory": "Brunei",
+		"isoCode": "BRN",
+		"power": "United Kingdom",
+		"startYear": 1888,
+		"endYear": 1984
+	},
+	{
+		"territory": "Burkina Faso",
+		"isoCode": "BFA",
+		"power": "France",
+		"startYear": 1895,
+		"endYear": 1960
+	},
+	{
+		"territory": "Burundi",
+		"isoCode": "BDI",
+		"power": "Germany",
+		"startYear": 1899,
+		"endYear": 1922
+	},
+	{
+		"territory": "Burundi",
+		"isoCode": "BDI",
+		"power": "Belgium",
+		"startYear": 1923,
+		"endYear": 1962
+	},
+	{
+		"territory": "Cambodia",
+		"isoCode": "KHM",
+		"power": "France",
+		"startYear": 1884,
+		"endYear": 1953
+	},
+	{
+		"territory": "Cameroon",
+		"isoCode": "CMR",
+		"power": "Germany",
+		"startYear": 1884,
+		"endYear": 1916
+	},
+	{
+		"territory": "Cameroon",
+		"isoCode": "CMR",
+		"power": "France",
+		"startYear": 1922,
+		"endYear": 1960
+	},
+	{
+		"territory": "Canada",
+		"isoCode": "CAN",
+		"power": "France",
+		"startYear": 1608,
+		"endYear": 1762
+	},
+	{
+		"territory": "Canada",
+		"isoCode": "CAN",
+		"power": "United Kingdom",
+		"startYear": 1764,
+		"endYear": 1919
+	},
+	{
+		"territory": "Cape Verde",
+		"isoCode": "CPV",
+		"power": "Portugal",
+		"startYear": 1462,
+		"endYear": 1975
+	},
+	{
+		"territory": "Central African Republic",
+		"isoCode": "CAF",
+		"power": "France",
+		"startYear": 1906,
+		"endYear": 1960
+	},
+	{
+		"territory": "Chad",
+		"isoCode": "TCD",
+		"power": "France",
+		"startYear": 1910,
+		"endYear": 1960
+	},
+	{
+		"territory": "Chile",
+		"isoCode": "CHL",
+		"power": "Spain",
+		"startYear": 1541,
+		"endYear": 1818
+	},
+	{
+		"territory": "Colombia",
+		"isoCode": "COL",
+		"power": "Spain",
+		"startYear": 1525,
+		"endYear": 1820
+	},
+	{
+		"territory": "Comoros",
+		"isoCode": "COM",
+		"power": "France",
+		"startYear": 1914,
+		"endYear": 1975
+	},
+	{
+		"territory": "Congo",
+		"isoCode": "COG",
+		"power": "France",
+		"startYear": 1882,
+		"endYear": 1960
+	},
+	{
+		"territory": "Costa Rica",
+		"isoCode": "CRI",
+		"power": "Spain",
+		"startYear": 1524,
+		"endYear": 1821
+	},
+	{
+		"territory": "Cote d'Ivoire",
+		"isoCode": "CIV",
+		"power": "France",
+		"startYear": 1889,
+		"endYear": 1960
+	},
+	{
+		"territory": "Cuba",
+		"isoCode": "CUB",
+		"power": "Spain",
+		"startYear": 1511,
+		"endYear": 1899
+	},
+	{
+		"territory": "Cyprus",
+		"isoCode": "CYP",
+		"power": "United Kingdom",
+		"startYear": 1914,
+		"endYear": 1960
+	},
+	{
+		"territory": "Democratic Republic of Congo",
+		"isoCode": "COD",
+		"power": "Belgium",
+		"startYear": 1885,
+		"endYear": 1960
+	},
+	{
+		"territory": "Djibouti",
+		"isoCode": "DJI",
+		"power": "France",
+		"startYear": 1884,
+		"endYear": 1977
+	},
+	{
+		"territory": "Dominica",
+		"isoCode": "DMA",
+		"power": "France",
+		"startYear": 1632,
+		"endYear": 1763
+	},
+	{
+		"territory": "Dominica",
+		"isoCode": "DMA",
+		"power": "United Kingdom",
+		"startYear": 1805,
+		"endYear": 1978
+	},
+	{
+		"territory": "Dominican Republic",
+		"isoCode": "DOM",
+		"power": "Spain",
+		"startYear": 1495,
+		"endYear": 1865
+	},
+	{
+		"territory": "East Timor",
+		"isoCode": "TLS",
+		"power": "Portugal",
+		"startYear": 1642,
+		"endYear": 1975
+	},
+	{
+		"territory": "Ecuador",
+		"isoCode": "ECU",
+		"power": "Spain",
+		"startYear": 1535,
+		"endYear": 1829
+	},
+	{
+		"territory": "Egypt",
+		"isoCode": "EGY",
+		"power": "United Kingdom",
+		"startYear": 1882,
+		"endYear": 1935
+	},
+	{
+		"territory": "El Salvador",
+		"isoCode": "SLV",
+		"power": "Spain",
+		"startYear": 1528,
+		"endYear": 1821
+	},
+	{
+		"territory": "Equatorial Guinea",
+		"isoCode": "GNQ",
+		"power": "Portugal",
+		"startYear": 1778,
+		"endYear": 1778
+	},
+	{
+		"territory": "Equatorial Guinea",
+		"isoCode": "GNQ",
+		"power": "United Kingdom",
+		"startYear": 1827,
+		"endYear": 1857
+	},
+	{
+		"territory": "Equatorial Guinea",
+		"isoCode": "GNQ",
+		"power": "Spain",
+		"startYear": 1858,
+		"endYear": 1968
+	},
+	{
+		"territory": "Eritrea",
+		"isoCode": "ERI",
+		"power": "Italy",
+		"startYear": 1890,
+		"endYear": 1940
+	},
+	{
+		"territory": "Eritrea",
+		"isoCode": "ERI",
+		"power": "United Kingdom",
+		"startYear": 1942,
+		"endYear": 1951
+	},
+	{
+		"territory": "Eswatini",
+		"isoCode": "SWZ",
+		"power": "United Kingdom",
+		"startYear": 1903,
+		"endYear": 1968
+	},
+	{
+		"territory": "Fiji",
+		"isoCode": "FJI",
+		"power": "United Kingdom",
+		"startYear": 1874,
+		"endYear": 1970
+	},
+	{
+		"territory": "Gabon",
+		"isoCode": "GAB",
+		"power": "France",
+		"startYear": 1886,
+		"endYear": 1960
+	},
+	{
+		"territory": "Gambia",
+		"isoCode": "GMB",
+		"power": "United Kingdom",
+		"startYear": 1888,
+		"endYear": 1965
+	},
+	{
+		"territory": "Ghana",
+		"isoCode": "GHA",
+		"power": "Portugal",
+		"startYear": 1482,
+		"endYear": 1823
+	},
+	{
+		"territory": "Ghana",
+		"isoCode": "GHA",
+		"power": "United Kingdom",
+		"startYear": 1874,
+		"endYear": 1883
+	},
+	{
+		"territory": "Ghana",
+		"isoCode": "GHA",
+		"power": "United Kingdom",
+		"startYear": 1917,
+		"endYear": 1957
+	},
+	{
+		"territory": "Grenada",
+		"isoCode": "GRD",
+		"power": "France",
+		"startYear": 1650,
+		"endYear": 1761
+	},
+	{
+		"territory": "Grenada",
+		"isoCode": "GRD",
+		"power": "United Kingdom",
+		"startYear": 1763,
+		"endYear": 1974
+	},
+	{
+		"territory": "Guatemala",
+		"isoCode": "GTM",
+		"power": "Spain",
+		"startYear": 1524,
+		"endYear": 1821
+	},
+	{
+		"territory": "Guinea",
+		"isoCode": "GIN",
+		"power": "France",
+		"startYear": 1881,
+		"endYear": 1958
+	},
+	{
+		"territory": "Guinea-Bissau",
+		"isoCode": "GNB",
+		"power": "Portugal",
+		"startYear": 1879,
+		"endYear": 1974
+	},
+	{
+		"territory": "Guyana",
+		"isoCode": "GUY",
+		"power": "Netherlands",
+		"startYear": 1580,
+		"endYear": 1813
+	},
+	{
+		"territory": "Guyana",
+		"isoCode": "GUY",
+		"power": "United Kingdom",
+		"startYear": 1816,
+		"endYear": 1966
+	},
+	{
+		"territory": "Haiti",
+		"isoCode": "HTI",
+		"power": "France",
+		"startYear": 1665,
+		"endYear": 1804
+	},
+	{
+		"territory": "Honduras",
+		"isoCode": "HND",
+		"power": "Spain",
+		"startYear": 1524,
+		"endYear": 1821
+	},
+	{
+		"territory": "India",
+		"isoCode": "IND",
+		"power": "United Kingdom",
+		"startYear": 1857,
+		"endYear": 1947
+	},
+	{
+		"territory": "Indonesia",
+		"isoCode": "IDN",
+		"power": "Netherlands",
+		"startYear": 1623,
+		"endYear": 1962
+	},
+	{
+		"territory": "Iraq",
+		"isoCode": "IRQ",
+		"power": "United Kingdom",
+		"startYear": 1920,
+		"endYear": 1932
+	},
+	{
+		"territory": "Israel",
+		"isoCode": "ISR",
+		"power": "United Kingdom",
+		"startYear": 1923,
+		"endYear": 1948
+	},
+	{
+		"territory": "Jamaica",
+		"isoCode": "JAM",
+		"power": "Spain",
+		"startYear": 1509,
+		"endYear": 1654
+	},
+	{
+		"territory": "Jamaica",
+		"isoCode": "JAM",
+		"power": "United Kingdom",
+		"startYear": 1656,
+		"endYear": 1962
+	},
+	{
+		"territory": "Jordan",
+		"isoCode": "JOR",
+		"power": "United Kingdom",
+		"startYear": 1923,
+		"endYear": 1946
+	},
+	{
+		"territory": "Kenya",
+		"isoCode": "KEN",
+		"power": "United Kingdom",
+		"startYear": 1895,
+		"endYear": 1963
+	},
+	{
+		"territory": "Kiribati",
+		"isoCode": "KIR",
+		"power": "United Kingdom",
+		"startYear": 1892,
+		"endYear": 1979
+	},
+	{
+		"territory": "Kuwait",
+		"isoCode": "KWT",
+		"power": "United Kingdom",
+		"startYear": 1914,
+		"endYear": 1961
+	},
+	{
+		"territory": "Laos",
+		"isoCode": "LAO",
+		"power": "France",
+		"startYear": 1893,
+		"endYear": 1954
+	},
+	{
+		"territory": "Lebanon",
+		"isoCode": "LBN",
+		"power": "France",
+		"startYear": 1923,
+		"endYear": 1946
+	},
+	{
+		"territory": "Lesotho",
+		"isoCode": "LSO",
+		"power": "United Kingdom",
+		"startYear": 1884,
+		"endYear": 1966
+	},
+	{
+		"territory": "Libya",
+		"isoCode": "LBY",
+		"power": "Italy",
+		"startYear": 1912,
+		"endYear": 1942
+	},
+	{
+		"territory": "Libya",
+		"isoCode": "LBY",
+		"power": "United Kingdom",
+		"startYear": 1946,
+		"endYear": 1952
+	},
+	{
+		"territory": "Madagascar",
+		"isoCode": "MDG",
+		"power": "France",
+		"startYear": 1895,
+		"endYear": 1960
+	},
+	{
+		"territory": "Malawi",
+		"isoCode": "MWI",
+		"power": "United Kingdom",
+		"startYear": 1891,
+		"endYear": 1964
+	},
+	{
+		"territory": "Malaysia",
+		"isoCode": "MYS",
+		"power": "Portugal",
+		"startYear": 1511,
+		"endYear": 1641
+	},
+	{
+		"territory": "Malaysia",
+		"isoCode": "MYS",
+		"power": "United Kingdom",
+		"startYear": 1888,
+		"endYear": 1963
+	},
+	{
+		"territory": "Maldives",
+		"isoCode": "MDV",
+		"power": "United Kingdom",
+		"startYear": 1887,
+		"endYear": 1965
+	},
+	{
+		"territory": "Mali",
+		"isoCode": "MLI",
+		"power": "France",
+		"startYear": 1904,
+		"endYear": 1960
+	},
+	{
+		"territory": "Marshall Islands",
+		"isoCode": "MHL",
+		"power": "Germany",
+		"startYear": 1885,
+		"endYear": 1914
+	},
+	{
+		"territory": "Mauritania",
+		"isoCode": "MRT",
+		"power": "France",
+		"startYear": 1903,
+		"endYear": 1960
+	},
+	{
+		"territory": "Mauritius",
+		"isoCode": "MUS",
+		"power": "France",
+		"startYear": 1715,
+		"endYear": 1809
+	},
+	{
+		"territory": "Mauritius",
+		"isoCode": "MUS",
+		"power": "United Kingdom",
+		"startYear": 1811,
+		"endYear": 1968
+	},
+	{
+		"territory": "Mexico",
+		"isoCode": "MEX",
+		"power": "Spain",
+		"startYear": 1521,
+		"endYear": 1821
+	},
+	{
+		"territory": "Micronesia (country)",
+		"isoCode": "FSM",
+		"power": "Spain",
+		"startYear": 1650,
+		"endYear": 1899
+	},
+	{
+		"territory": "Morocco",
+		"isoCode": "MAR",
+		"power": "Spain",
+		"startYear": 1884,
+		"endYear": 1911
+	},
+	{
+		"territory": "Morocco",
+		"isoCode": "MAR",
+		"power": "Spain",
+		"startYear": 1957,
+		"endYear": 1975
+	},
+	{
+		"territory": "Mozambique",
+		"isoCode": "MOZ",
+		"power": "Portugal",
+		"startYear": 1885,
+		"endYear": 1975
+	},
+	{
+		"territory": "Myanmar",
+		"isoCode": "MMR",
+		"power": "United Kingdom",
+		"startYear": 1886,
+		"endYear": 1948
+	},
+	{
+		"territory": "Namibia",
+		"isoCode": "NAM",
+		"power": "Germany",
+		"startYear": 1885,
+		"endYear": 1914
+	},
+	{
+		"territory": "Namibia",
+		"isoCode": "NAM",
+		"power": "United Kingdom",
+		"startYear": 1916,
+		"endYear": 1920
+	},
+	{
+		"territory": "Nauru",
+		"isoCode": "NRU",
+		"power": "Germany",
+		"startYear": 1888,
+		"endYear": 1913
+	},
+	{
+		"territory": "Nauru",
+		"isoCode": "NRU",
+		"power": "United Kingdom",
+		"startYear": 1915,
+		"endYear": 1968
+	},
+	{
+		"territory": "New Zealand",
+		"isoCode": "NZL",
+		"power": "United Kingdom",
+		"startYear": 1840,
+		"endYear": 1920
+	},
+	{
+		"territory": "Nicaragua",
+		"isoCode": "NIC",
+		"power": "Spain",
+		"startYear": 1524,
+		"endYear": 1821
+	},
+	{
+		"territory": "Niger",
+		"isoCode": "NER",
+		"power": "France",
+		"startYear": 1922,
+		"endYear": 1960
+	},
+	{
+		"territory": "Nigeria",
+		"isoCode": "NGA",
+		"power": "United Kingdom",
+		"startYear": 1899,
+		"endYear": 1960
+	},
+	{
+		"territory": "Pakistan",
+		"isoCode": "PAK",
+		"power": "United Kingdom",
+		"startYear": 1857,
+		"endYear": 1947
+	},
+	{
+		"territory": "Palau",
+		"isoCode": "PLW",
+		"power": "Germany",
+		"startYear": 1885,
+		"endYear": 1885
+	},
+	{
+		"territory": "Palau",
+		"isoCode": "PLW",
+		"power": "Germany",
+		"startYear": 1900,
+		"endYear": 1914
+	},
+	{
+		"territory": "Panama",
+		"isoCode": "PAN",
+		"power": "Spain",
+		"startYear": 1519,
+		"endYear": 1821
+	},
+	{
+		"territory": "Papua New Guinea",
+		"isoCode": "PNG",
+		"power": "United Kingdom",
+		"startYear": 1884,
+		"endYear": 1920
+	},
+	{
+		"territory": "Paraguay",
+		"isoCode": "PRY",
+		"power": "Spain",
+		"startYear": 1537,
+		"endYear": 1811
+	},
+	{
+		"territory": "Peru",
+		"isoCode": "PER",
+		"power": "Spain",
+		"startYear": 1533,
+		"endYear": 1824
+	},
+	{
+		"territory": "Philippines",
+		"isoCode": "PHL",
+		"power": "Spain",
+		"startYear": 1565,
+		"endYear": 1898
+	},
+	{
+		"territory": "Qatar",
+		"isoCode": "QAT",
+		"power": "United Kingdom",
+		"startYear": 1916,
+		"endYear": 1971
+	},
+	{
+		"territory": "Rwanda",
+		"isoCode": "RWA",
+		"power": "Germany",
+		"startYear": 1899,
+		"endYear": 1915
+	},
+	{
+		"territory": "Rwanda",
+		"isoCode": "RWA",
+		"power": "Belgium",
+		"startYear": 1922,
+		"endYear": 1962
+	},
+	{
+		"territory": "Saint Kitts and Nevis",
+		"isoCode": "KNA",
+		"power": "United Kingdom",
+		"startYear": 1623,
+		"endYear": 1983
+	},
+	{
+		"territory": "Saint Lucia",
+		"isoCode": "LCA",
+		"power": "France",
+		"startYear": 1650,
+		"endYear": 1813
+	},
+	{
+		"territory": "Saint Lucia",
+		"isoCode": "LCA",
+		"power": "United Kingdom",
+		"startYear": 1815,
+		"endYear": 1979
+	},
+	{
+		"territory": "Saint Vincent and the Grenadines",
+		"isoCode": "VCT",
+		"power": "United Kingdom",
+		"startYear": 1762,
+		"endYear": 1979
+	},
+	{
+		"territory": "Samoa",
+		"isoCode": "WSM",
+		"power": "Germany",
+		"startYear": 1900,
+		"endYear": 1913
+	},
+	{
+		"territory": "Samoa",
+		"isoCode": "WSM",
+		"power": "United Kingdom",
+		"startYear": 1915,
+		"endYear": 1920
+	},
+	{
+		"territory": "Sao Tome and Principe",
+		"isoCode": "STP",
+		"power": "Portugal",
+		"startYear": 1522,
+		"endYear": 1975
+	},
+	{
+		"territory": "Senegal",
+		"isoCode": "SEN",
+		"power": "United Kingdom",
+		"startYear": 1693,
+		"endYear": 1817
+	},
+	{
+		"territory": "Senegal",
+		"isoCode": "SEN",
+		"power": "France",
+		"startYear": 1854,
+		"endYear": 1960
+	},
+	{
+		"territory": "Seychelles",
+		"isoCode": "SYC",
+		"power": "France",
+		"startYear": 1756,
+		"endYear": 1794
+	},
+	{
+		"territory": "Seychelles",
+		"isoCode": "SYC",
+		"power": "United Kingdom",
+		"startYear": 1814,
+		"endYear": 1976
+	},
+	{
+		"territory": "Sierra Leone",
+		"isoCode": "SLE",
+		"power": "United Kingdom",
+		"startYear": 1896,
+		"endYear": 1961
+	},
+	{
+		"territory": "Singapore",
+		"isoCode": "SGP",
+		"power": "United Kingdom",
+		"startYear": 1826,
+		"endYear": 1963
+	},
+	{
+		"territory": "Solomon Islands",
+		"isoCode": "SLB",
+		"power": "Germany",
+		"startYear": 1885,
+		"endYear": 1892
+	},
+	{
+		"territory": "Solomon Islands",
+		"isoCode": "SLB",
+		"power": "United Kingdom",
+		"startYear": 1919,
+		"endYear": 1978
+	},
+	{
+		"territory": "Somalia",
+		"isoCode": "SOM",
+		"power": "United Kingdom",
+		"startYear": 1888,
+		"endYear": 1904
+	},
+	{
+		"territory": "Somalia",
+		"isoCode": "SOM",
+		"power": "United Kingdom",
+		"startYear": 1937,
+		"endYear": 1960
+	},
+	{
+		"territory": "South Africa",
+		"isoCode": "ZAF",
+		"power": "Netherlands",
+		"startYear": 1652,
+		"endYear": 1806
+	},
+	{
+		"territory": "South Africa",
+		"isoCode": "ZAF",
+		"power": "United Kingdom",
+		"startYear": 1814,
+		"endYear": 1920
+	},
+	{
+		"territory": "Sri Lanka",
+		"isoCode": "LKA",
+		"power": "Portugal",
+		"startYear": 1619,
+		"endYear": 1656
+	},
+	{
+		"territory": "Sri Lanka",
+		"isoCode": "LKA",
+		"power": "United Kingdom",
+		"startYear": 1798,
+		"endYear": 1948
+	},
+	{
+		"territory": "Sudan",
+		"isoCode": "SDN",
+		"power": "United Kingdom",
+		"startYear": 1898,
+		"endYear": 1956
+	},
+	{
+		"territory": "Suriname",
+		"isoCode": "SUR",
+		"power": "Netherlands",
+		"startYear": 1667,
+		"endYear": 1974
+	},
+	{
+		"territory": "Syria",
+		"isoCode": "SYR",
+		"power": "France",
+		"startYear": 1923,
+		"endYear": 1946
+	},
+	{
+		"territory": "Tanzania",
+		"isoCode": "TZA",
+		"power": "Germany",
+		"startYear": 1891,
+		"endYear": 1917
+	},
+	{
+		"territory": "Tanzania",
+		"isoCode": "TZA",
+		"power": "United Kingdom",
+		"startYear": 1918,
+		"endYear": 1963
+	},
+	{
+		"territory": "Togo",
+		"isoCode": "TGO",
+		"power": "Germany",
+		"startYear": 1885,
+		"endYear": 1916
+	},
+	{
+		"territory": "Togo",
+		"isoCode": "TGO",
+		"power": "France",
+		"startYear": 1922,
+		"endYear": 1960
+	},
+	{
+		"territory": "Tonga",
+		"isoCode": "TON",
+		"power": "United Kingdom",
+		"startYear": 1900,
+		"endYear": 1970
+	},
+	{
+		"territory": "Trinidad and Tobago",
+		"isoCode": "TTO",
+		"power": "Spain",
+		"startYear": 1592,
+		"endYear": 1796
+	},
+	{
+		"territory": "Trinidad and Tobago",
+		"isoCode": "TTO",
+		"power": "United Kingdom",
+		"startYear": 1798,
+		"endYear": 1962
+	},
+	{
+		"territory": "Tunisia",
+		"isoCode": "TUN",
+		"power": "France",
+		"startYear": 1881,
+		"endYear": 1956
+	},
+	{
+		"territory": "Tuvalu",
+		"isoCode": "TUV",
+		"power": "United Kingdom",
+		"startYear": 1892,
+		"endYear": 1979
+	},
+	{
+		"territory": "Uganda",
+		"isoCode": "UGA",
+		"power": "United Kingdom",
+		"startYear": 1894,
+		"endYear": 1962
+	},
+	{
+		"territory": "United Arab Emirates",
+		"isoCode": "ARE",
+		"power": "United Kingdom",
+		"startYear": 1892,
+		"endYear": 1971
+	},
+	{
+		"territory": "United States",
+		"isoCode": "USA",
+		"power": "United Kingdom",
+		"startYear": 1607,
+		"endYear": 1783
+	},
+	{
+		"territory": "Uruguay",
+		"isoCode": "URY",
+		"power": "Spain",
+		"startYear": 1625,
+		"endYear": 1679
+	},
+	{
+		"territory": "Uruguay",
+		"isoCode": "URY",
+		"power": "Spain",
+		"startYear": 1823,
+		"endYear": 1828
+	},
+	{
+		"territory": "Vanuatu",
+		"isoCode": "VUT",
+		"power": "France",
+		"startYear": 1887,
+		"endYear": 1905
+	},
+	{
+		"territory": "Venezuela",
+		"isoCode": "VEN",
+		"power": "Spain",
+		"startYear": 1556,
+		"endYear": 1821
+	},
+	{
+		"territory": "Vietnam",
+		"isoCode": "VNM",
+		"power": "France",
+		"startYear": 1887,
+		"endYear": 1954
+	},
+	{
+		"territory": "Yemen",
+		"isoCode": "YEM",
+		"power": "United Kingdom",
+		"startYear": 1959,
+		"endYear": 1967
+	},
+	{
+		"territory": "Zambia",
+		"isoCode": "ZMB",
+		"power": "United Kingdom",
+		"startYear": 1923,
+		"endYear": 1964
+	},
+	{
+		"territory": "Zimbabwe",
+		"isoCode": "ZWE",
+		"power": "United Kingdom",
+		"startYear": 1923,
+		"endYear": 1980
+	}
+]

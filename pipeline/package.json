@@ -1,0 +1,21 @@
+{
+	"name": "colonialism-stats",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"db:push": "drizzle-kit push",
+		"import": "tsx scripts/import-coldat.ts data/colonizers.csv",
+		"export": "tsx scripts/export-json.ts"
+	},
+	"dependencies": {
+		"better-sqlite3": "^12.9.0",
+		"csv-parse": "^5.5.6",
+		"drizzle-orm": "^0.36.0"
+	},
+	"devDependencies": {
+		"@types/better-sqlite3": "^7.6.11",
+		"drizzle-kit": "^0.28.0",
+		"tsx": "^4.19.0",
+		"typescript": "^5.6.0"
+	}
+}
