@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+pipeline/node_modules
+pipeline/data.db
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
